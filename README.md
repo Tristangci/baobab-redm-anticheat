@@ -7,8 +7,8 @@
 **All-in-one package: Lua Resource + Professional Web Panel**
 
 🌍 **Official Website:** [Baobab Anticheat — RedM Access Security](https://www.twiste-services.net)
-🕹️ **Live Demo:** [panel.twiste-services.net/demo/dashboard](https://www.twiste-services.net/demo/dashboard)
-📚 **Docs:** [panel.twiste-services.net/docs/installation](https://www.twiste-services.net/docs/installation)
+🕹️ **Live Demo:** [www.twiste-services.net/demo/dashboard](https://www.twiste-services.net/demo/dashboard)
+📚 **Docs:** [www.twiste-services.net/docs/installation](https://www.twiste-services.net/docs/installation)
 💬 **Discord:** [discord.gg/mz2qARWUJB](https://discord.gg/mz2qARWUJB)
 
 </div>
@@ -158,7 +158,7 @@ ensure baobab
 
 **Baobab AC (twiste_AC) — Built for serious servers. Deploy with confidence.**
 
-🌐 Visit us at: [https://panel.twiste-services.net](https://www.twiste-services.net)
+🌐 Visit us at: [https://www.twiste-services.net](https://www.twiste-services.net)
 
 **RedM Anti-Cheat | RedM Anticheat | VORP Anticheat | RedM Protection | Web Dashboard | twiste AC | Baobab Anticheat**
 
